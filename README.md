@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<a href="https://fluffle.cc/canibalismo">fluffle</a>
+<a href="https://rentry.co/canibalismo">rentry</a>
 
 <p align="center">
 $\color{#C3D682}{\textsf{ >?wassdfs }}$ 
