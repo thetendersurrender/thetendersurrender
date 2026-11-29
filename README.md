@@ -14,6 +14,6 @@
 <a href="https://rentry.co/canibalismo">rentry</a>
 
 <p align="center">
-$\color{#416600}{\textsf{ :33 < *AC paws at you* }}$ 
+$\color{#416600}{\textsf{ :33 < but do you think you could purrhaps please spare your computer for just the most fl33ting of moments? }}$ 
 <p align="center">
 <img src="https://files.catbox.moe/r6fotz.png" width="600" alt="Description">
