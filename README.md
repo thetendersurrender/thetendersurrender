@@ -6,6 +6,8 @@
 <a href="https://hits.sh/github.com/thetendersurrender/"><img alt="Hits" src="https://hits.sh/github.com/thetendersurrender.svg?label=Paws&color=6baa1a&labelColor=3c511a"/></a>
 <p align="center">  
 <img src="https://files.catbox.moe/aaf23l.png" width="600" alt="Nepeta">
+  
+ <img src="https://files.catbox.moe/a2pkir.gif" width="100" alt="Nepeta">
 </p>
 
 <p align="center">
