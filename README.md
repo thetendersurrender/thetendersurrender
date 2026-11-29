@@ -12,6 +12,6 @@
 <a href="https://rentry.co/canibalismo">rentry</a>
 
 <p align="center">
-$\color{#C3D682}{\textsf{ This is… purrfect! }}$ 
+$\color{#416600}{\textsf{ :33 < *AC paws at you* }}$ 
 <p align="center">
 <img src="https://files.catbox.moe/r6fotz.png" width="600" alt="Description">
