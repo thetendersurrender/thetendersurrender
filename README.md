@@ -3,15 +3,15 @@
 <p align="center">
 
 <p align="center"> 
-<a href="https://hits.sh/github.com/thetendersurrender/"><img alt="Hits" src="https://hits.sh/github.com/thetendersurrender.svg?label=Flowers&color=acea4f&labelColor=ffffff"/></a>
+<a href="https://hits.sh/github.com/thetendersurrender/"><img alt="Hits" src="https://hits.sh/github.com/thetendersurrender.svg?label=Paws&color=6baa1a&labelColor=3c511a"/></a>
 <p align="center">  
-<img src="https://files.catbox.moe/ufi012.png" width="600" alt="Description">
+<img src="https://files.catbox.moe/aaf23l.png" width="600" alt="Nepeta">
 </p>
 
 <p align="center">
 <a href="https://rentry.co/canibalismo">rentry</a>
 
 <p align="center">
-$\color{#C3D682}{\textsf{ >?wassdfs }}$ 
+$\color{#C3D682}{\textsf{ This is… purrfect! }}$ 
 <p align="center">
 <img src="https://files.catbox.moe/r6fotz.png" width="600" alt="Description">
